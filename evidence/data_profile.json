@@ -1,0 +1,40 @@
+{
+  "source_file": "/mnt/data/roshan_execution/Roshan_Predictive_Maintenance_Full_Implementation/data/demo/DEMO_NOT_UCI.csv",
+  "sha256": "6b0f08e8f9d5d929a755dd6b21c51cf3999f532febfa45335a576900a2dfc3eb",
+  "rows": 1500,
+  "columns": 14,
+  "failed": 85,
+  "normal": 1415,
+  "failure_rate": 0.056666666666666664,
+  "feature_missing": {
+    "Type": 0,
+    "Air temperature [K]": 0,
+    "Process temperature [K]": 0,
+    "Rotational speed [rpm]": 0,
+    "Torque [Nm]": 0,
+    "Tool wear [min]": 0
+  },
+  "type_counts": {
+    "L": 758,
+    "M": 435,
+    "H": 307
+  },
+  "predictor_columns": [
+    "Type",
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]"
+  ],
+  "excluded_from_predictors": [
+    "UDI",
+    "Product ID",
+    "TWF",
+    "HDF",
+    "PWF",
+    "OSF",
+    "RNF"
+  ],
+  "dataset_kind": "SYNTHETIC_DEMO_NOT_UCI"
+}

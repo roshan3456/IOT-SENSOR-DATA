@@ -1,0 +1,38 @@
+{
+  "model_name": "Random Forest",
+  "threshold": 0.16,
+  "cv_metrics": {
+    "accuracy": 0.8875,
+    "precision": 0.296969696969697,
+    "recall": 0.7205882352941176,
+    "f1": 0.4206008583690987,
+    "f2": 0.5606407322654462,
+    "roc_auc": 0.8704401371856163,
+    "average_precision": 0.5258645481499276,
+    "true_negative": 1016,
+    "false_positive": 116,
+    "false_negative": 19,
+    "true_positive": 49
+  },
+  "test_metrics": {
+    "accuracy": 0.9066666666666666,
+    "precision": 0.37777777777777777,
+    "recall": 1.0,
+    "f1": 0.5483870967741935,
+    "f2": 0.7522123893805309,
+    "roc_auc": 0.9750571606734567,
+    "average_precision": 0.7567455163895107,
+    "true_negative": 255,
+    "false_positive": 28,
+    "false_negative": 0,
+    "true_positive": 17
+  },
+  "test_size": 300,
+  "training_size": 1200,
+  "seed": 42,
+  "cv_folds": 3,
+  "selection_rule": "largest out-of-fold F2, tie-break on average precision",
+  "threshold_rule": "maximize OOF F2 among thresholds with precision >= 0.20 if feasible",
+  "precision_floor_met": true,
+  "data_source": "SYNTHETIC_DEMO_NOT_UCI"
+}

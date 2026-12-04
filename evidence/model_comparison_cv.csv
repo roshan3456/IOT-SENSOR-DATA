@@ -1,0 +1,4 @@
+model,threshold,precision_floor_met,best_params,cv_accuracy,cv_precision,cv_recall,cv_f1,cv_f2,cv_roc_auc,cv_average_precision,cv_true_negative,cv_false_positive,cv_false_negative,cv_true_positive
+Random Forest,0.16,True,"{""classifier__max_depth"": 12, ""classifier__min_samples_leaf"": 2}",0.8875,0.296969696969697,0.7205882352941176,0.4206008583690987,0.5606407322654462,0.8704401371856163,0.5258645481499276,1016,116,19,49
+Gradient Boosting,0.34,True,"{""classifier__learning_rate"": 0.08, ""classifier__max_leaf_nodes"": 15}",0.9433333333333334,0.5,0.5441176470588235,0.5211267605633803,0.5346820809248555,0.8560395447931823,0.5456188666753674,1095,37,31,37
+Logistic Regression,0.64,True,"{""classifier__C"": 1.0}",0.865,0.22988505747126436,0.5882352941176471,0.3305785123966942,0.4484304932735426,0.7900124714196634,0.22382013035627688,998,134,28,40

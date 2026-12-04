@@ -1,0 +1,93 @@
+{
+  "health": [
+    200,
+    {
+      "status": "ready",
+      "version": "1.0.0",
+      "dataset_kind": "SYNTHETIC_DEMO_NOT_UCI"
+    }
+  ],
+  "metadata": [
+    200,
+    {
+      "model_name": "Random Forest",
+      "model_version": "1.0.0",
+      "threshold": 0.16,
+      "features": [
+        "Type",
+        "Air temperature [K]",
+        "Process temperature [K]",
+        "Rotational speed [rpm]",
+        "Torque [Nm]",
+        "Tool wear [min]"
+      ],
+      "dataset_kind": "SYNTHETIC_DEMO_NOT_UCI",
+      "dataset_sha256": "6b0f08e8f9d5d929a755dd6b21c51cf3999f532febfa45335a576900a2dfc3eb",
+      "trained_at_utc": "2026-11-22T17:30:00.988433+00:00",
+      "python_version": "3.13.5",
+      "scikit_learn_version": "1.8.0",
+      "random_seed": 42,
+      "test_metrics": {
+        "accuracy": 0.9066666666666666,
+        "precision": 0.37777777777777777,
+        "recall": 1.0,
+        "f1": 0.5483870967741935,
+        "f2": 0.7522123893805309,
+        "roc_auc": 0.9750571606734567,
+        "average_precision": 0.7567455163895107,
+        "true_negative": 255,
+        "false_positive": 28,
+        "false_negative": 0,
+        "true_positive": 17
+      },
+      "train_size": 1200,
+      "test_size": 300,
+      "scope": "Binary failure classification on synthetic observations; NOT failure timing, RUL, or a real IoT deployment",
+      "warning": "Decision-support prototype only. Requires site-specific prospective validation for operational use."
+    }
+  ],
+  "single_prediction": [
+    200,
+    {
+      "predicted_failure": false,
+      "failure_probability": 0.0,
+      "threshold": 0.16,
+      "alert_level": "NORMAL",
+      "model_name": "Random Forest",
+      "model_version": "1.0.0",
+      "dataset_kind": "SYNTHETIC_DEMO_NOT_UCI"
+    }
+  ],
+  "batch_prediction": [
+    200,
+    [
+      {
+        "predicted_failure": false,
+        "failure_probability": 0.0,
+        "threshold": 0.16,
+        "alert_level": "NORMAL",
+        "model_name": "Random Forest",
+        "model_version": "1.0.0",
+        "dataset_kind": "SYNTHETIC_DEMO_NOT_UCI"
+      },
+      {
+        "predicted_failure": true,
+        "failure_probability": 0.311658,
+        "threshold": 0.16,
+        "alert_level": "MAINTENANCE_REVIEW",
+        "model_name": "Random Forest",
+        "model_version": "1.0.0",
+        "dataset_kind": "SYNTHETIC_DEMO_NOT_UCI"
+      }
+    ]
+  ],
+  "openapi": {
+    "status": 200,
+    "endpoints": [
+      "/health",
+      "/metadata",
+      "/predict",
+      "/predict/batch"
+    ]
+  }
+}

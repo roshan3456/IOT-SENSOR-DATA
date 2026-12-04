@@ -1,0 +1,18 @@
+{
+  "model": "Gradient Boosting",
+  "dataset": "SYNTHETIC_DEMO_NOT_UCI",
+  "threshold": 0.1,
+  "metrics": {
+    "accuracy": 0.8657,
+    "precision": 0.5943,
+    "recall": 0.9403,
+    "f1": 0.7283,
+    "f2": 0.8422,
+    "roc_auc": 0.9673,
+    "average_precision": 0.9277,
+    "tn": 480,
+    "fp": 86,
+    "fn": 8,
+    "tp": 126
+  }
+}

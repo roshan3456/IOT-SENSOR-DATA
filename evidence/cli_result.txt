@@ -1,0 +1,9 @@
+{
+  "predicted_failure": false,
+  "failure_probability": 0.0,
+  "threshold": 0.16,
+  "alert_level": "NORMAL",
+  "model_name": "Random Forest",
+  "model_version": "1.0.0",
+  "dataset_kind": "SYNTHETIC_DEMO_NOT_UCI"
+}

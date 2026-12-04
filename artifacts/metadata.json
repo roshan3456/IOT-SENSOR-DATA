@@ -1,0 +1,56 @@
+{
+  "model_name": "Gradient Boosting",
+  "trained_at_utc": "2026-11-22T18:20:51.582778+00:00",
+  "dataset_kind": "SYNTHETIC_DEMO_NOT_UCI",
+  "dataset_file": "demo_sensor_data.csv",
+  "dataset_sha256": "7ec30e88e750162ef5d6bf814f61e9c8274be52e0930efdbc44e58cea05f500c",
+  "rows": 3500,
+  "positive_cases": 672,
+  "train_rows": 2800,
+  "test_rows": 700,
+  "threshold": 0.1,
+  "features": [
+    "Type",
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]"
+  ],
+  "metrics": {
+    "accuracy": 0.8657,
+    "precision": 0.5943,
+    "recall": 0.9403,
+    "f1": 0.7283,
+    "f2": 0.8422,
+    "roc_auc": 0.9673,
+    "average_precision": 0.9277,
+    "tn": 480,
+    "fp": 86,
+    "fn": 8,
+    "tp": 126
+  },
+  "cv_comparison": [
+    {
+      "model": "Logistic Regression",
+      "cv_f2": 0.4986,
+      "cv_average_precision": 0.3855
+    },
+    {
+      "model": "Random Forest",
+      "cv_f2": 0.7078,
+      "cv_average_precision": 0.8781
+    },
+    {
+      "model": "Gradient Boosting",
+      "cv_f2": 0.7744,
+      "cv_average_precision": 0.9139
+    }
+  ],
+  "split": "Stratified 80/20 random split; 3-fold CV training only",
+  "limitations": "AI4I data are generated/synthetic, not observed industrial IoT streams. Classification is not remaining useful life or forecasting. No chronological independent equipment holdout.",
+  "software": {
+    "python": "3.13.5",
+    "sklearn": "1.8.0"
+  }
+}

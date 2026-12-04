@@ -1,0 +1,25 @@
+
+Training and tuning Logistic Regression...
+  OOF average precision: 0.224; F2: 0.448; threshold: 0.64
+
+Training and tuning Random Forest...
+  OOF average precision: 0.526; F2: 0.561; threshold: 0.16
+
+Training and tuning Gradient Boosting...
+  OOF average precision: 0.546; F2: 0.535; threshold: 0.34
+
+SAVED: /mnt/data/roshan_execution/Roshan_Predictive_Maintenance_Full_Implementation/outputs
+Selected: Random Forest threshold: 0.16
+Held-out test: {
+  "accuracy": 0.9066666666666666,
+  "precision": 0.37777777777777777,
+  "recall": 1.0,
+  "f1": 0.5483870967741935,
+  "f2": 0.7522123893805309,
+  "roc_auc": 0.9750571606734567,
+  "average_precision": 0.7567455163895107,
+  "true_negative": 255,
+  "false_positive": 28,
+  "false_negative": 0,
+  "true_positive": 17
+}
